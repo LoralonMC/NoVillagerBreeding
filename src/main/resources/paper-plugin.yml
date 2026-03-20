@@ -1,0 +1,8 @@
+name: NoVillagerBreeding
+version: '${version}'
+main: dev.oakheart.novillagerbreeding.NoVillagerBreeding
+description: 'A simplified plugin to disable all villager breeding.'
+api-version: '1.21.10'
+authors:
+  - Loralon
+website: https://github.com/LoralonMC/NoVillagerBreeding
