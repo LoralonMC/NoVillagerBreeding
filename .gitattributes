@@ -1,0 +1,7 @@
+# Normalize all text files to LF in the repository.
+# Working-tree line endings follow the user's core.autocrlf setting.
+* text=auto eol=lf
+
+# Windows shell scripts keep CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
