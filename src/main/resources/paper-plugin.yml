@@ -2,7 +2,7 @@ name: NoVillagerBreeding
 version: '${version}'
 main: dev.oakheart.novillagerbreeding.NoVillagerBreeding
 description: 'A simplified plugin to disable all villager breeding.'
-api-version: '1.21.10'
+api-version: '26.1.2'
 authors:
   - Loralon
 website: https://github.com/LoralonMC/NoVillagerBreeding
